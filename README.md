@@ -11,3 +11,5 @@ adk web .
 Open **http://localhost:8000** and chat with the agent.
 
 CLI option: `adk run gemma_agent`
+
+Push to GitHub to trigger CI/CD automatically via GitHub Actions.
